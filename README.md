@@ -1,0 +1,2 @@
+# RETAIL SALES ANALYSIS DASHBOARD
+An interactive Retail Sales Analysis Dashboard developed using Microsoft Power BI to analyze and visualize retail sales performance. The dashboard provides insights into total sales, product categories, sales trends, and business performance through interactive charts, graphs, and visualizations. It helps identify sales patterns, understand product performance, and support better business decision-making using data analysis.
